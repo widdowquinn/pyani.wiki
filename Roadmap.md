@@ -17,4 +17,5 @@ More specificially, I would like to enable operations such as:
 * `pyani.py anib my_organism -o my_organism_ANIb --scheduler SGE`: conduct ANIb analysis on the genomes in the directory `my_organism`
 * `pyani.py render my_organism_ANIm --gmethod seaborn`: draw graphical output for the ANIm analysis in the directory `my_organism_ANIm`
 * `pyani.py classify my_organism_ANIm`: conduct classification analysis of ANIm results in the directory `my_organism_ANIm`
-
+* `pyani.py db --setdb my_db`: specify the database (sqlite3?) to hold comparison data
+* `pyani.py db --update my_organism_ANIm`: update the current comparison data database with the results contained in `my_organism_ANIm` - this might be useful after a partial run/failure.
