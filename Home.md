@@ -4,6 +4,6 @@ Welcome to the `pyani` wiki!
 
 - **Development**
   - Testing
-    - [Continuous Integration](Continuous Integration)
+    - [Continuous Integration](continuous-integration)
   - [Roadmap](roadmap)
   - [Style](style)
