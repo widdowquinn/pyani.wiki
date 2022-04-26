@@ -2,5 +2,8 @@ Welcome to the `pyani` wiki!
 
 # Index
 
-* [Roadmap](roadmap)
-* [Style](style)
+- **Development**
+  - Testing
+    - [Continuous Integration](continuous_integration)
+  - [Roadmap](roadmap)
+  - [Style](style)
