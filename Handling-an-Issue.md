@@ -8,7 +8,7 @@
   - Make a note in the corresponding issue that development will be carried out under that branch
 - If the issue is best handled in a new branch
   - Create a new branch with a name in the format `issue_NNN` (e.g. for issue `#123` this would be `issue_123`
-  - Create this branch based from the current `HEAD` on `master`, e.g. with `git branch master && git checkout -b issue_123`
+  - Create this branch based from the current `HEAD` on `master`, e.g. with `git checkout master && git checkout -b issue_123`
 
 # 3. Work on the solution within the issue branch
 
