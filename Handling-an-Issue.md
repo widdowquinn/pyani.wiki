@@ -36,6 +36,8 @@ It may also be useful to see all changes that differ between your branch and `ma
 [...]
 ```
 
+shows the commits that apply to the current branch, but not `master`.
+
 # 4. Rebase your branch against master
 
 - Use `git rebase master` and follow the instructions to check conflicts manually, to bring your branch up to date with `master` prior to merging.
