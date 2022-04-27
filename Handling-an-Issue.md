@@ -1,4 +1,8 @@
-# 1. Decide whether the issue requires a new branch for development
+# 1. Fork this repository into your own account
+
+- Please [add write access for `pyani` maintainers](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) so we can modify your PR
+
+# 2. Decide whether the issue requires a new branch for development
 
 - If the issue can be handled best within an existing branch (_not_ `master`)
   - Make a note in the corresponding issue that development will be carried out under that branch
@@ -6,7 +10,7 @@
   - Create a new branch with a name in the format `issue_NNN` (e.g. for issue `#123` this would be `issue_123`
   - Create this branch based from the current `HEAD` on `master`, e.g. with `git branch master && git checkout -b issue_123`
 
-# 2. Work on the solution within the issue branch
+# 3. Work on the solution within the issue branch
 
 - During development, it may be useful periodically to rebase to the `master` branch to avoid some tedious admin at the final PR/merge
 
@@ -32,11 +36,11 @@ It may also be useful to see all changes that differ between your branch and `ma
 [...]
 ```
 
-# 3. Rebase your branch against master
+# 4. Rebase your branch against master
 
 - Use `git rebase master` and follow the instructions to check conflicts manually, to bring your branch up to date with `master` prior to merging.
 
-# 4. Run repository tests
+# 5. Run repository tests
 
 - If a new feature is added, ensure that there are tests for it, and that they integrate with `pytest`
 - If a bug is being fixed, ensure that the bug is covered by tests (this may require writing new tests)
@@ -51,7 +55,7 @@ pytest -v
 - It is OK if tests `XPASS` and `XFAIL`.
 - It is OK if there are warnings that do not impact on the package function.
 
-# 5. Push the branch, and submit a pull request
+# 6. Push the branch, and submit a pull request
 
 Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) to manage the pull request.
 
@@ -68,3 +72,5 @@ Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) t
 - Assign a milestone (if necessary) by clicking on the **Milestone** link in the sidebar
 
 # 6. If the pull request tests pass and the reviewer approves, your changes will be merged
+
+- We prefer to delete the branch when a pull request is accepted
