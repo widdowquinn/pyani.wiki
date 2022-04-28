@@ -41,7 +41,7 @@ This should be extensive and detailed, ideally anticipating user questions
 
 ## 3. Wiki documentation: Developer guides, user-level FAQs
 
-This documentation will be dynamic and subject to change as development proceeds
+This documentation will be dynamic and subject to change as development proceeds; it should not be specific to the repo's contents at any one point in time
 
 - Project roadmap
 - How to contribute as a developer
