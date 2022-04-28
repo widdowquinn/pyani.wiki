@@ -2,7 +2,7 @@ Welcome to the `pyani` wiki!
 
 # FAQ
 
-- [`mummer`/`nucmer` fails with `bad interpreter`](nucmer-bad-interpreter)
+- [`mummer`/`nucmer` fails with `bad interpreter`](`nucmer`-`mummer`-fails-with-`bad-interpreter`-error)
 
 # Development
 
