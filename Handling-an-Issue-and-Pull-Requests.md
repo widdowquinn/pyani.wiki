@@ -1,8 +1,8 @@
-# 1. Fork this repository into your own account
+### 1. Fork this repository into your own account
 
 - Please [add write access for `pyani` maintainers](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) so we can modify your PR
 
-# 2. Decide whether the issue requires a new branch for development
+### 2. Decide whether the issue requires a new branch for development
 
 - If the issue can be handled best within an existing branch (_not_ `master`)
   - Make a note in the corresponding issue that development will be carried out under that branch
@@ -10,7 +10,7 @@
   - Create a new branch with a name in the format `issue_NNN` (e.g. for issue `#123` this would be `issue_123`
   - Create this branch based from the current `HEAD` on `master`, e.g. with `git checkout master && git checkout -b issue_123`
 
-# 3. Work on the solution within the issue branch
+### 3. Work on the solution within the issue branch
 
 - During development, it may be useful periodically to rebase to the `master` branch to avoid some tedious admin at the final PR/merge
 
@@ -38,11 +38,11 @@ It may also be useful to see all changes that differ between your branch and `ma
 
 shows the commits that apply to the current branch, but not `master`.
 
-# 4. Rebase your branch against master
+### 4. Rebase your branch against master
 
 - Use `git rebase master` and follow the instructions to check conflicts manually, to bring your branch up to date with `master` prior to merging.
 
-# 5. Run repository tests
+### 5. Run repository tests
 
 - If a new feature is added, ensure that there are tests for it, and that they integrate with `pytest`
 - If a bug is being fixed, ensure that the bug is covered by tests (this may require writing new tests)
@@ -57,7 +57,7 @@ pytest -v
 - It is OK if tests `XPASS` and `XFAIL`.
 - It is OK if there are warnings that do not impact on the package function.
 
-# 6. Push the branch, and submit a pull request
+### 6. Push the branch, and submit a pull request
 
 Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) to manage the pull request.
 
@@ -67,14 +67,15 @@ Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) t
 - The `pyani` repo uses [continuous integration](continuous-integration), and automated tests will be run to check the code
   - If these do not pass, please revise the code
 
-<!--
+*NB. The rest of step 6 requires access to features unavailable to users; only maintainers are expected to follow these instructions.*
+
 - Select at least one reviewer by clicking on the **Reviewers** link in the sidebar
 - Select at least one assignee by clicking on the **Assignees** link in the sidebar
 - Assign labels to the pull request (if necessary) by clicking on the **Labels** link in the sidebar
 - Assign the `pyani` project (if necessary) by clicking on the **Projects** link in the sidebar
 - Assign a milestone (if necessary) by clicking on the **Milestone** link in the sidebar
--->
 
-# 6. If the pull request tests pass and the reviewer approves, your changes will be merged
+
+### 7. If the pull request tests pass and the reviewer approves, your changes will be merged
 
 - We prefer to delete the branch when a pull request is accepted
