@@ -19,7 +19,7 @@ This is necessary to hold a record of the issue, and its progress to completion.
 - If there are related issue numbers, please include them with the hash syntax (e.g. `#123` to mention issue number 123). This links the issues together so that we can track related problems and requests.
 
 ## Maintainers
-The following instructions require access to features unavailable to users; only maintainers are expected to follow these.
+*NB. The following instructions require access to features unavailable to users; only maintainers are expected to follow these.*
 
 ### 3. Assign a label to the issue, using the **Labels** link in the sidebar
 
