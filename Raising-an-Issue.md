@@ -18,6 +18,8 @@ This is necessary to hold a record of the issue, and its progress to completion.
   - When appropriate - if possible - include a minimal input dataset for reproducibility
 - If there are related issue numbers, please include them with the hash syntax (e.g. `#123` to mention issue number 123). This links the issues together so that we can track related problems and requests.
 
+
+<!--
 # 3. Assign a label to the issue, using the **Labels** link in the sidebar
 
 This helps us triage and prioritise issues.
@@ -36,4 +38,4 @@ This helps manage overall progress of the project.
 - Feature requests should be added to an appropriate milestone.
   - If unsure which milestone to choose, please contact @widdowquinn or @baileythegreen
 
-
+-->
