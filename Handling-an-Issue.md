@@ -67,11 +67,13 @@ Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) t
 - The `pyani` repo uses [continuous integration](continuous-integration), and automated tests will be run to check the code
   - If these do not pass, please revise the code
 
+<!--
 - Select at least one reviewer by clicking on the **Reviewers** link in the sidebar
 - Select at least one assignee by clicking on the **Assignees** link in the sidebar
 - Assign labels to the pull request (if necessary) by clicking on the **Labels** link in the sidebar
 - Assign the `pyani` project (if necessary) by clicking on the **Projects** link in the sidebar
 - Assign a milestone (if necessary) by clicking on the **Milestone** link in the sidebar
+-->
 
 # 6. If the pull request tests pass and the reviewer approves, your changes will be merged
 
