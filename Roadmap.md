@@ -5,91 +5,98 @@
 * functionality similar to v0.2.x
 
 #### Subcommands
-| Issue | PR |  |
-| :- | :- | :- |
-| 123 | 338 | ANIb(lastall) |
-| 124 | | TETRA |
-| 150 | | Classify |
-| 378 | 387 | Alembic |
-| -- | 364 | Compare |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 123 | anib_123 | 338 | ANIb(lastall) |
+| 124 |  |  | TETRA |
+| 150 |  |  | Classify |
+| 378 | alembic_378 | 387 | Alembic |
+| -- | compare | 364 | Compare |
 
 #### Features
-| Issue | PR |  |
-| :-| :- | :- |
-| 146 | | Config file |
-| 215 | | SLURM support |
-| 147 | | Pipe 3rd party output to temp location |
+| Issue | Branch | PR |  |
+| :-| :- | :- | :- |
+| 146 |  |  | Config file |
+| 215 |  |  | SLURM support |
+| 147 |  |  | Pipe 3rd party output to temp location |
 
 #### Questions
-| Issue | PR |  |
-| :- | :- | :- |
-| 151 | | ANIm metric status |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 151 |  |  | ANIm metric status |
 
 #### Bugs
-| Issue | PR |  |
-| :- | :- | :- |
-| 373 | 376 | ANIm should not be symmetric |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 373 | issue_373 | 376 | ANIm should not be symmetric |
+| 383 | issue_383 | 387 | `try/except` around extraction in `pyani download`|
+| 371 |  |  | `ValueError: zero-size array to reduction operation minimum which has no identity` |
+| 342 | issue_342, noextend_342 |  | Use `--noextend` in NUCmer as a rule |
+| 340 |  |  | Alignment coverage >1.0 |
 
 #### Misc.
-| Issue | PR |  |
-| :- | :- | :- |
-| 145 | | Warnings for 0-identity comparisons |
-| 188 | | Propagate labels for taxon determination |
-| 392 | | Rationalise documentation |
-| 152 | | Update logging exceptions |
-| 248 | | Make v0.2 default branch; rename master to v0.3 |
-| 194 | | Adopt concurrent.futures in place of multiprocessing |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 145 | | | Warnings for 0-identity comparisons |
+| 188 | | | Propagate labels for taxon determination |
+| 392 | | | Rationalise documentation |
+| 152 | | | Update logging exceptions |
+| 248 | | | Make v0.2 default branch; rename master to v0.3 |
+| 194 | | | Adopt concurrent.futures in place of multiprocessing |
 
 #### Close?
- Issue | PR |  |
-| :- | :- | :- |
-| 221 | | Missing labels and captions in plots with default settings |
-| 129 | | ANIm: check class/label files before loading sequences |
+ Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 221 |  |  | Missing labels and captions in plots with default settings |
+| 129 |  |  | ANIm: check class/label files before loading sequences |
+| 350 |  |  | Sparse distance matrix |
 
 
 ### Milestone 0.3.1
 * Extension of pyani v0.3.0 to add new functionality and outputs
 
 #### Subcommands
-| Issue | PR |  |
-| :- | :- | :- |
-| 187 | 370 | Tree |
-| 180 | | Evolve |
-| 135 | |  Subsample |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 187 |  | 370 | Tree |
+| 180 |  |  | Evolve |
+| 135 |  |  |  Subsample |
+| 362 |  |  | Add tests for `--recovery` mode |
 
 #### Features
-| Issue | PR |  |
-| :- | :- | :- |      
-| 136 | | Use JSON for labels/classes files |
-| 116 | | Order rows and columns in clustering order like images |
-| 94 | | Fetching only N genomes |
-| 343 | | --dry-run flag |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 136 |  |  | Use JSON for labels/classes files |
+| 116 |  |  | Order rows and columns in clustering order like images |
+| 94 |  |  | Fetching only N genomes |
+| 343 |  |  | --dry-run flag |
 
 #### Bugs
-| Issue | PR |  |
-| :- | :- | :- |
-| 14 | | Collating results is slow for large datasets (>1500 genomes) |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 14 |  |  | Collating results is slow for large datasets (>1500 genomes) |
+| 306 |  |  | NUCmer job generation for large jobs slows down rapidly |
 
 
 ### Milestone 0.3.2
 * Extension of pyani v0.3.1 to accommodate alternative measures of similarity
 
 #### Subcommands
-| Issue | PR |  |
-| :- | :- | :- |
-| 156 | | wANI |
-| 155 | | gANI |
-| 137 | | mash |
-| 16 | | AAI |
+| Issue | Branch | PR |  |
+| :- | :- | :- | :- |
+| 156 |  |  | wANI |
+| 155 |  |  | gANI |
+| 137 |  |  | mash |
+| 16 |  |  | AAI |
 
 
 ### Milestone 0.3.3
 * Flask interface onto pyani database.
 
 #### Features
-| Issue | PR |  |
+| Issue | Branch | PR |  |
 | :- | :- | :- |
-| 148 | | Flask interface onto SQLite3 backend |
+| 148 |  |  | Flask interface onto SQLite3 backend |
 
 
 ***
