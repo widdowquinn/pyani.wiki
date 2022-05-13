@@ -107,7 +107,7 @@
 
 #### Features
 | Issue | Branch | PR |  |
-| :- | :- | :- |
+| :- | :- | :- | :- |
 | [148](../../issues/148) |  |  | Flask interface onto SQLite3 backend |
 
 
