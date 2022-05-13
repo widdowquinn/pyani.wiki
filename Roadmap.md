@@ -6,13 +6,13 @@
 #### Bugs
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [248](../../issues/248) |  |  | Make [`version_0_2`](../../tree/master) the default branch; rename [`master`](../../tree/master) |
-| [396](../../issues/396) |  |  | Checklist of steps for this update |
+| [248](../issues/248) |  |  | Make [`version_0_2`](../tree/master) the default branch; rename [`master`](../tree/master) |
+| [396](../issues/396) |  |  | Checklist of steps for this update |
 
 #### Close?
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [125](../../issues/125) |  |  | Error in running `--rerender` option |
+| [125](../issues/125) |  |  | Error in running `--rerender` option |
 
 ###  Milestone 0.3.0
 * new command-line API
@@ -21,47 +21,47 @@
 #### Subcommands
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [123](../../issues/123) | [anib_123](../../tree/anib_123) | [338](../../pull/338) | ANIb(lastall) |
-| [124](../../issues/124) |  |  | TETRA |
-| [150](../../issues/150) |  |  | Classify |
-| [378](../../issues/378) | [alembic_378](../../tree/alembic_378) | [387](../../pull/387) | Alembic |
-| -- | [compare](../../tree/compare) | [364](../../pull/364) | Compare |
+| [123](../issues/123) | [anib_123](../tree/anib_123) | [338](../pull/338) | ANIb(lastall) |
+| [124](../issues/124) |  |  | TETRA |
+| [150](../issues/150) |  |  | Classify |
+| [378](../issues/378) | [alembic_378](../tree/alembic_378) | [387](../pull/387) | Alembic |
+| -- | [compare](../tree/compare) | [364](../pull/364) | Compare |
 
 #### Features
 | Issue | Branch | PR |  |
 | :-| :- | :- | :- |
-| [146](../../issues/146) |  |  | Config file |
-| [215](../../issues/215) |  |  | SLURM support |
-| [147](../../issues/147) |  |  | Pipe 3rd party output to temp location |
+| [146](../issues/146) |  |  | Config file |
+| [215](../issues/215) |  |  | SLURM support |
+| [147](../issues/147) |  |  | Pipe 3rd party output to temp location |
 
 #### Questions
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [151](../../issues/151) |  |  | ANIm metric status |
+| [151](../issues/151) |  |  | ANIm metric status |
 
 #### Bugs
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [373](../../issues/373) | [issue_373](../../tree/issue_373) | [376](../../pull/376) | ANIm should not be symmetric |
-| [383](../../issues/383) | [issue_383](../../tree/issue_383) | [385](../../pull/385) | `try/except` around extraction in `pyani download`|
-| [371](../../issues/371) |  |  | `ValueError: zero-size array to reduction operation minimum which has no identity` |
-| [342](../../issues/342) | [issue_342](../../tree/issue_342), [noextend_342](../../tree/noextend_342) |  | Use `--noextend` in NUCmer as a rule |
-| [340](../../issues/340) |  |  | Alignment coverage >1.0 |
+| [373](../issues/373) | [issue_373](../tree/issue_373) | [376](../pull/376) | ANIm should not be symmetric |
+| [383](../issues/383) | [issue_383](../tree/issue_383) | [385](../pull/385) | `try/except` around extraction in `pyani download`|
+| [371](../issues/371) |  |  | `ValueError: zero-size array to reduction operation minimum which has no identity` |
+| [342](../issues/342) | [issue_342](../tree/issue_342), [noextend_342](../tree/noextend_342) |  | Use `--noextend` in NUCmer as a rule |
+| [340](../issues/340) |  |  | Alignment coverage >1.0 |
 
 #### Misc.
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [145](../../issues/145) |  |  | Warnings for 0-identity comparisons |
-| [188](../../issues/188) |  |  | Propagate labels for taxon determination |
-| [392](../../issues/392) |  |  | Rationalise documentation |
-| [152](../../issues/152) |  |  | Update logging exceptions |
-| [194](../../issues/194) |  |  | Adopt concurrent.futures in place of multiprocessing |
+| [145](../issues/145) |  |  | Warnings for 0-identity comparisons |
+| [188](../issues/188) |  |  | Propagate labels for taxon determination |
+| [392](../issues/392) |  |  | Rationalise documentation |
+| [152](../issues/152) |  |  | Update logging exceptions |
+| [194](../issues/194) |  |  | Adopt concurrent.futures in place of multiprocessing |
 
 #### Close?
  Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [221](../../issues/221) |  |  | Missing labels and captions in plots with default settings |
-| [129](../../issues/129) |  |  | ANIm: check class/label files before loading sequences |
+| [221](../issues/221) |  |  | Missing labels and captions in plots with default settings |
+| [129](../issues/129) |  |  | ANIm: check class/label files before loading sequences |
 
 
 ### Milestone 0.3.1
@@ -70,24 +70,24 @@
 #### Subcommands
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [187](../../issues/187) | [tree_186](../../tree/tree_186) | [370](../../pull/370) | Tree (branch named for a now-closed issue) |
-| [180](../../issues/180) |  |  | Evolve |
-| [135](../../issues/135) |  |  |  Subsample |
-| [362](../../issues/362) |  |  | Add tests for `--recovery` mode |
+| [187](../issues/187) | [tree_186](../tree/tree_186) | [370](../pull/370) | Tree (branch named for a now-closed issue) |
+| [180](../issues/180) |  |  | Evolve |
+| [135](../issues/135) |  |  |  Subsample |
+| [362](../issues/362) |  |  | Add tests for `--recovery` mode |
 
 #### Features
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [136](../../issues/136) |  |  | Use JSON for labels/classes files |
-| [116](../../issues/116) |  |  | Order rows and columns in clustering order like images |
-| [94](../../issues/94) |  |  | Fetching only N genomes |
-| [343](../../issues/343) |  |  | --dry-run flag |
+| [136](../issues/136) |  |  | Use JSON for labels/classes files |
+| [116](../issues/116) |  |  | Order rows and columns in clustering order like images |
+| [94](../issues/94) |  |  | Fetching only N genomes |
+| [343](../issues/343) |  |  | --dry-run flag |
 
 #### Bugs
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [14](../../issues/14) |  |  | Collating results is slow for large datasets (>1500 genomes) |
-| [306](../../issues/306) |  |  | NUCmer job generation for large jobs slows down rapidly |
+| [14](../issues/14) |  |  | Collating results is slow for large datasets (>1500 genomes) |
+| [306](../issues/306) |  |  | NUCmer job generation for large jobs slows down rapidly |
 
 
 ### Milestone 0.3.2
@@ -96,10 +96,10 @@
 #### Subcommands
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [156](../../issues/156) |  |  | wANI |
-| [155](../../issues/155) |  |  | gANI |
-| [137](../../issues/137) |  |  | mash |
-| [16](../../issues/16) |  |  | AAI |
+| [156](../issues/156) |  |  | wANI |
+| [155](../issues/155) |  |  | gANI |
+| [137](../issues/137) |  |  | mash |
+| [16](../issues/16) |  |  | AAI |
 
 
 ### Milestone 0.3.3
@@ -108,7 +108,7 @@
 #### Features
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [148](../../issues/148) |  |  | Flask interface onto SQLite3 backend |
+| [148](../issues/148) |  |  | Flask interface onto SQLite3 backend |
 
 
 ***
