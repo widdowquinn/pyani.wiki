@@ -9,7 +9,7 @@
 - If the issue can be handled best within an existing branch (_not_ `master`)
   - Make a note in the corresponding issue that development will be carried out under that branch
 - If the issue is best handled in a new branch
-  - Create a new branch with a name in the format `issue_NNN` (e.g. for issue `#123` this would be `issue_123`
+  - Create a new branch with a name in the format `issue_NNN` (e.g. for issue `#123` this would be `issue_123`)
   - Create this branch based from the current `HEAD` on `master`, e.g. with `git checkout master && git checkout -b issue_123`
 
 ### 3. Work on the solution within the issue branch
@@ -64,7 +64,8 @@ pytest -v
 Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) to manage the pull request.
 
 - Complete the pull request template
-  - Please link any issues or directly with the hash syntax (e.g. `#123` for issue 123), and if this is a fix please use a phrase like `fixes #123` as this allows the automated project management to pick up on issues and mark them closed.
+  - Please link any related issues with the hash syntax (e.g. `#123` for issue 123), and if this is a fix please use a phrase like `fixes #123` as this allows the automated project management to pick up on issues and mark them closed.
+  - Some of the checkbox tasks may not apply for all PRs; an incomplete checklist does not automatically prevent a PR from being merged, in such cases.
 
 - The `pyani` repo uses [continuous integration](continuous-integration), and automated tests will be run to check the code
   - If these do not pass, please revise the code
@@ -80,4 +81,6 @@ Use the [GitHub Pull Request page](https://github.com/widdowquinn/pyani/pulls) t
 
 ### 7. If the pull request tests pass and the reviewer approves, your changes will be merged
 
+- Reviewers may ask for code changes/additional tests/documentation to accompany a Pull Requst as part of the review, or may add such things themselves
 - We prefer to delete the branch when a pull request is accepted
+- Those submitting Pull Requests that are merged will be acknowledged as contributors to the project
