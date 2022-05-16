@@ -1,5 +1,7 @@
 Welcome to the `pyani` wiki!
 
+If you have suggestions on improving the content, clarity, or accessibility of this wiki, please start a [new Discussion](https://github.com/widdowquinn/pyani/discussions/new) (if, for instance, you need input from maintainers on the best solution) or create a [new Issue](https://github.com/widdowquinn/pyani/issues/new) (if you have a concrete idea that can be implemented).
+
 ## FAQ
 
 This section of the home page contains some standard answers to questions that recur on the `pyani` repository [`Issues`](https://github.com/widdowquinn/pyani/issues) page.
