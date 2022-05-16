@@ -6,7 +6,8 @@ If you have suggestions on improving the content, clarity, or accessibility of t
 
 This section of the home page contains some standard answers to questions that recur on the `pyani` repository [`Issues`](https://github.com/widdowquinn/pyani/issues) page.
 
-- [`mummer`/`nucmer` fails with `bad interpreter`](`nucmer`-`mummer`-fails-with-`bad-interpreter`-error)
+- [`mummer`/`nucmer` fails with `bad interpreter`](https://github.com/widdowquinn/pyani/wiki/Known-issues-with-third-party-tools#nucmer-mummer-fails-with-bad-interpreter-error)
+- [`fastANI` installation (via `conda`) will fail for Python 3.9 on macOS](https://github.com/widdowquinn/pyani/wiki/Known-issues-with-third-party-tools#fastani-installation-via-conda-will-fail-for-python-39-on-macos)
 
 ## Development
 
