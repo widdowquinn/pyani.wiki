@@ -1,4 +1,4 @@
-# Overall Strategy
+## Overall Strategy
 
 Currently, we use [CircleCI](https://circleci.com/) to manage continuous integration for `pyani` development. We use [CodeCov](https://about.codecov.io/) to monitor test coverage.
 
@@ -8,7 +8,7 @@ Tests are run on demand for GitHub pull requests at the [`pyani` repository](htt
 
 The CircleCI config file is found at [.circleci/config.yml](https://github.com/widdowquinn/pyani/blob/master/.circleci/config.yml) under the repository root.
 
-## Operating System and Python versions
+### Operating System and Python versions
 
 We use pre-built CircleCI Docker convenience images as a base for testing. These are all based on Ubuntu. We use distinct images for each of the Python versions we test:
 
@@ -18,11 +18,11 @@ We use pre-built CircleCI Docker convenience images as a base for testing. These
 - Python 3.9: `cimg/python:3.9.5`
 - Python 3.10: `cimg/python:3.10.1`
 
-### Test workflow definitions
+#### Test workflow definitions
 
 As per DRY principles, the test workflows are defined once as a template, for `cimg/python:3.8.9`, and reused for each of the other Docker images (defined at the bottom of the `config.yml` file).
 
-## Testing Environment Setup
+### Testing Environment Setup
 
 The working directory for testing in each image is `~/repo`.
 
@@ -58,7 +58,7 @@ pip install -r requirements-pyqt-pip.txt
 pip install -e .
 ```
 
-## Test Strategy
+### Test Strategy
 
 The `pytest` test suit includes integration tests (`test_subcmd_*.py`) and unit tests (the rest). Some tests take an appreciable time to execute on the CircleCI images and can cause the run to exceed the allowed time without a response. As a consequence, we subdivide the tests into _slow_ and _not slow_ tests, that are run separately. The _slow_ tests are mostly tests of the legacy scripts, and these are expected to be deprecated at some future date.
 
@@ -79,7 +79,7 @@ The _test output_ is written to `tests/test_output`, and is the same output as w
 
 The _coverage_results_ are separate XML files for the _slow_ and _not slow_ tests. These are uploaded to CodeCov, where they are merged (see [this page](https://docs.codecov.com/docs/merging-reports) for details).
 
-## Dependency Caching
+### Dependency Caching
 
 We use [CircleCI's ability to cache dependendencies](https://circleci.com/docs/2.0/caching/). Each unique combination of Python version and requirements file is used to generate a cache of the `/home/circleci/.pyenv` directory, minimising redownload of Python dependencies. The cache key is defined as:
 
@@ -88,5 +88,3 @@ pyani-dependencies-pip-{{ .Environment.CIRCLE_JOB }}-{{ .Branch }}-{{ checksum "
 ```
 
 which combines the `CIRCLE_JOB` environment variable (i.e. the job name) with the branch being tested, and checksums for each of the requirements files.
-
-- 
