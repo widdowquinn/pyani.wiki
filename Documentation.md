@@ -1,15 +1,15 @@
-# Where to Find Documentation
+## Where to Find Documentation
 
 1. [`README.md` introductory landing page](https://widdowquinn.github.io/pyani/)
 2. [`ReadTheDocs` user documentation for `pyani` v0.3.x](https://pyani.readthedocs.io/en/latest/)
 3. [Wiki documentation for development](https://github.com/widdowquinn/pyani/wiki)
 4. In the source code for implementation details
 
-# Documentation Strategy
+## Documentation Strategy
 
 We aim to keep documentation in four different places, with a different aim in mind for each.
 
-## 1. `README.md`: A user's first encounter with the `pyani` software and codebase
+### 1. `README.md`: A user's first encounter with the `pyani` software and codebase
 
 This should be brief (as short as possible, but no shorter), but provide enough information to the user that they understand
 
@@ -25,7 +25,7 @@ This should be brief (as short as possible, but no shorter), but provide enough 
 - who wrote the software
 - licensing
 
-## 2. ReadTheDocs: User-level documentation
+### 2. ReadTheDocs: User-level documentation
 
 This should be extensive and detailed, ideally anticipating user questions
 
@@ -39,7 +39,7 @@ This should be extensive and detailed, ideally anticipating user questions
 - how to report bugs, feature requests, or other issues
 - a FAQ
 
-## 3. Wiki documentation: Developer guides, user-level FAQs
+### 3. Wiki documentation: Developer guides, user-level FAQs
 
 This documentation will be dynamic and subject to change as development proceeds; it should not be specific to the repo's contents at any one point in time
 
@@ -56,7 +56,7 @@ This documentation will be dynamic and subject to change as development proceeds
   - how continuous integration and testing is implemented
 - FAQ: this is intended to be dynamic, with questions moving to the "static" FAQ in ReadTheDocs as they are resolved
 
-## 4. In-code documentation
+### 4. In-code documentation
 
 - Header/licence information
 - File/module-level docstring
