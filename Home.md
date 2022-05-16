@@ -2,6 +2,8 @@ Welcome to the `pyani` wiki!
 
 # FAQ
 
+This section of the home page contains some standard answers to questions that recur on the `pyani` repository [`Issues`](https://github.com/widdowquinn/pyani/issues) page.
+
 - [`mummer`/`nucmer` fails with `bad interpreter`](`nucmer`-`mummer`-fails-with-`bad-interpreter`-error)
 
 # Development
