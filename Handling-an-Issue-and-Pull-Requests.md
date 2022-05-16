@@ -1,3 +1,5 @@
+## Please follow these steps:
+
 ### 1. Fork this repository into your own account
 
 - Please [add write access for `pyani` maintainers](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork) so we can modify your PR
