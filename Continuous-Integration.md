@@ -1,6 +1,6 @@
 ## Overall Strategy
 
-Currently, we use [CircleCI](https://circleci.com/) to manage continuous integration for `pyani` development. We use [CodeCov](https://about.codecov.io/) to monitor test coverage.
+Currently, we use [CircleCI](https://circleci.com/) to manage continuous integration for `pyani` development. We use [CodeCov](https://about.codecov.io/) to monitor test coverage and [CodeFactor](https://www.codefactor.io/) for automated code review.
 
 Tests are managed using the [`pytest`](https://docs.pytest.org/en/7.1.x/) package, and the [`pytest-cov`](https://pypi.org/project/pytest-cov/) plugin to generate test coverage output.
 
@@ -31,8 +31,21 @@ The first action is that `apt-get` is updated, and upgraded, to ensure the base 
 - `csh`
 - `mummer`
 - `ncbi-blast+`
+- `fastani`
+<!-- once Alembic support is merged in...
+- `sqlite`
+- `sqldiff`
+-->
 
 The unsupported, deprecated, legacy BLAST tool is not available through `apt-get` or any of the other package managers, so this is installed  as binaries downloaded from the NCBI FTP site.
+
+```bash
+curl -o legacy_blast.tar.gz ftp://ftp.ncbi.nlm.nih.gov/blast/executables/legacy.NOTSUPPORTED/2.2.26/blast-2.2.26-x64-linux.tar.gz
+tar -zxf legacy_blast.tar.gz
+echo 'export PATH=$PWD/blast-2.2.26/bin:$PATH' >> $BASH_ENV
+source $BASH_ENV
+```
+`fastANI` is also unavailable through these routes.
 
 ```bash
 wget https://github.com/ParBLiSS/FastANI/releases/download/v1.33/fastANI-Linux64-v1.33.zip
@@ -41,6 +54,24 @@ echo 'export PATH=$PWD:$PATH' >> $BASH_ENV
 source $BASH_ENV
 fastANI -h
 ```
+
+<!-- The required version of `sqlite` and `sqldiff` in general are also unavailable through `apt-get` and `conda`, so are built from binaries:
+
+```bash
+version=version-3.37.0
+wget https://github.com/sqlite/sqlite/archive/refs/tags/${version}.tar.gz
+tar xzf ${version}.tar.gz    ;#  Unpack the source tree into "sqlite"
+mkdir bld                ;#  Build will occur in a sibling directory
+cd bld                   ;#  Change to the build directory
+../sqlite-${version}/configure      ;#  Run the configure script
+make                     ;#  Run the makefile.
+make sqlite3.c           ;#  Build the "amalgamation" source file
+make test                ;#  Run some tests (requires Tcl)
+echo "export PATH=~/repo/bld:$PATH" >> $BASH_ENV
+source $BASH_ENV
+echo $PATH
+```
+-->
 
 Python/`pyani` dependencies are installed using `pip`. The `setuptools` and `virtualenv` packages are updated prior to dependency installation:
 
@@ -60,7 +91,7 @@ pip install -e .
 
 ### Test Strategy
 
-The `pytest` test suit includes integration tests (`test_subcmd_*.py`) and unit tests (the rest). Some tests take an appreciable time to execute on the CircleCI images and can cause the run to exceed the allowed time without a response. As a consequence, we subdivide the tests into _slow_ and _not slow_ tests, that are run separately. The _slow_ tests are mostly tests of the legacy scripts, and these are expected to be deprecated at some future date.
+The `pytest` test suite includes integration tests (`test_subcmd_*.py`) and unit tests (the rest). Some tests take an appreciable time to execute on the CircleCI images and can cause the run to exceed the allowed time without a response. As a consequence, we subdivide the tests into _slow_ and _not slow_ tests, that are run separately. The _slow_ tests are mostly tests of the legacy scripts, and these are expected to be deprecated at some future date.
 
 The tests are run as two distinct jobs:
 
