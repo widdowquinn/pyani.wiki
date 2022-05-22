@@ -9,10 +9,11 @@
 | [248](../issues/248) |  |  | Make [`version_0_2`](../tree/master) the default branch; rename [`master`](../tree/master) |
 | [396](../issues/396) |  |  | Checklist of steps for this update |
 
+<!--
 #### Close?
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
-| [125](../issues/125) |  |  | Error in running `--rerender` option |
+-->
 
 ###  Milestone 0.3.0
 * new command-line API
