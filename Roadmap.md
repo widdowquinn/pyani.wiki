@@ -48,6 +48,7 @@
 | [371](../issues/371) |  |  | `ValueError: zero-size array to reduction operation minimum which has no identity` |
 | [342](../issues/342) | [issue_342](../tree/issue_342), [noextend_342](../tree/noextend_342) |  | Use `--noextend` in NUCmer as a rule |
 | [340](../issues/340) |  |  | Alignment coverage >1.0 |
+| [402](../issues/402) | [issue_402](../tree/issue_402) | [404](../pull/404) | `test_cli_parsing()` tests fail when `pytest` is run with no flags |
 
 #### Misc.
 | Issue | Branch | PR |  |
@@ -56,7 +57,7 @@
 | [188](../issues/188) |  |  | Propagate labels for taxon determination |
 | [392](../issues/392) |  |  | Rationalise documentation |
 | [152](../issues/152) |  |  | Update logging exceptions |
-| [194](../issues/194) |  |  | Adopt concurrent.futures in place of multiprocessing |
+| [194](../issues/194) |  |  | Adopt `concurrent.futures` in place of `multiprocessing` |
 
 #### Close?
  Issue | Branch | PR |  |
@@ -73,7 +74,7 @@
 | :- | :- | :- | :- |
 | [187](../issues/187) | [tree_186](../tree/tree_186) | [370](../pull/370) | Tree (branch named for a now-closed issue) |
 | [180](../issues/180) |  |  | Evolve |
-| [135](../issues/135) |  |  |  Subsample |
+| [135](../issues/135) |  |  | Subsample |
 | [362](../issues/362) |  |  | Add tests for `--recovery` mode |
 
 #### Features
