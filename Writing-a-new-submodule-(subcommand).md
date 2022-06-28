@@ -1,4 +1,4 @@
-*Note: This page describes the parts of a `pyani` subcommand and the required (additions to) files in general terms first; then goes into more specifics. There is also a branch, [blueprint](../tree/blueprint), that shows the additions necessary to create a mock subcommand called 'blueprint'. The relevant bits of code can be found in the files that contain `blueprint` in the name, or by searching for `blueprint` in the codebase (e.g., using `grep`). Additions to existing files are preceded by comments containing this word.*
+*Note: This page describes the parts of a `pyani` subcommand and the required (additions to) files in general terms first; then goes into more specifics. There is also a branch, [subcmd_blueprint](../tree/subcmd_blueprint), that shows the additions necessary to create a mock subcommand called 'blueprint'. The relevant bits of code can be found in the files that contain `blueprint` in the name, or by searching for `blueprint` in the codebase (e.g., using `grep`). Additions to existing files are preceded by comments containing this word.*
 
 ## General overview
 
