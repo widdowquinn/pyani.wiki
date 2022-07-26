@@ -190,6 +190,7 @@ def test_get_version_exe_not_executable(executable_not_executable, monkeypatch):
 
 The fixture, `executable_not_executable` is defined in `conftest.py` as:
 
+```python
 @pytest.fixture
 def executable_not_executable(monkeypatch):
     """
