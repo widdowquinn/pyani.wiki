@@ -302,7 +302,7 @@ The return value for `mock_access()` is once again changed from `False` to `True
 
 These mock functions return some custom classes that are defined earlier in `conftest.py`:
 
-``python
+```python
 class MockProcess(NamedTuple):
     """Mock process object."""
 
