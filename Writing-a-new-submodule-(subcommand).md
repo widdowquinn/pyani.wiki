@@ -2,6 +2,41 @@
 
 ## General overview
 
+Parts of the `pyani` file structure that will be discussed are shown here:
+
+```markdown
+.
+|
+├── docs
+│   └── <doc files>
+├── pyani
+│   ├── pyani_graphics
+│   │   └── ...
+│   ├── scripts
+│   │   ├── parsers
+│   │   │   ├── __init__.py
+│   │   │   └── <parsers>
+│   │   ├── subcommands
+│   │   │   ├── __init__.py
+│   │   │   └── <subcommands>
+│   │   ├── __init__.py
+│   │   └── <other scripts>
+│   ├── __init__.py
+│   └── <API files>
+├── scratch
+│   └── ...
+├── tests
+│   ├── ...
+│   ├── conftest.py
+│   ├── README.md
+│   └── <test files>
+├── ...
+├── README.md
+├── <requirements files>
+└── ...
+```
+
+
 When adding a submodule, there are several parts that need to be written and connected to the rest of the project. These can be generally thought of as:
 
 - the code,
@@ -116,6 +151,25 @@ Once the new subcommand shows up in the command line, start sketching out the co
     - `get_version()`
     - functions that construct command lines
     - functions that parse results files and load results into the database
+
+#### Adding dependencies
+
+In the course of adding code, it may be that new dependencies need to be added to `pyani`. This is perfectly fine, though worth considering whether the dependency is truly necessary, or whether the same thing can be accomplished by one that already exists (in the interest of keeping `pyani` smaller).
+
+If the dependency does need to be added, it will be appended to one of the `requirements*.txt` files. *Which* file, depends on the type of dependency, and where it can be installed from.
+
+- General dependency needed for running `pyani``
+    * Most dependencies will be listed in `requirements.txt`. Do this, unless one of the following points applies.
+- New third-party tool
+    * If it is a new third-party tool, it will be listed in `requirements-thirdparty.txt`
+- Specific to developing `pyani`.
+    * If the requirement is only needed for actively developing `pyani` (this includes being able to run the test suite), it belongs in `requirements-dev.txt`.
+- Only installable via `pip``
+    * If the requirement can not be installed via `conda`, it should be added to `requirements-pip.txt`.
+- Other cases
+    * Edge cases sometimes arise that require different treatment. This has been the case with two dependencies thus far:
+        - `fastANI`, where there is a known situation where installation fails, and including it in a file with other dependencies would result in none of them being installed in that situation; and
+        - `pyqt`, where it must be specified differently for installation via `pip` and `conda`.
 
 ### Tests
 
