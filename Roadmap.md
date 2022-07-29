@@ -1,13 +1,12 @@
 ## Current roadmap (2022)
 
-### Mileston 0.2.12
+### Milestone 0.2.12
 * updates to version 2 distribution on PyPI and bioconda
 
 #### Bugs
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
 | [248](../issues/248) |  |  | Make [`version_0_2`](../tree/master) the default branch; rename [`master`](../tree/master) |
-| [396](../issues/396) |  |  | Checklist of steps for this update |
 
 <!--
 #### Close?
@@ -73,7 +72,7 @@
 | Issue | Branch | PR |  |
 | :- | :- | :- | :- |
 | [187](../issues/187) | [tree_186](../tree/tree_186) | [370](../pull/370) | Tree (branch named for a now-closed issue) |
-| [180](../issues/180) |  |  | Evolve |
+| [180](../issues/180) | [evolve](../tree/evolve) |  | Evolve |
 | [135](../issues/135) |  |  | Subsample |
 | [362](../issues/362) |  |  | Add tests for `--recovery` mode |
 
